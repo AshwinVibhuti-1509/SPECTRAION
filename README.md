@@ -1,5 +1,11 @@
 # SPECTRAION | Virtual Lab
 
+![Conceptual sample mixing and optical and electrical calibration pathways](docs/editorial/banner.svg)
+
+[Open the virtual lab](https://ashwinvibhuti-1509.github.io/SPECTRAION/) · [Scientific scope](#scientific-scope)
+
+*Conceptual illustration; no experimental readings are represented.*
+
 **Detection of Beverage Dilution Using Optical Absorbance and Ionic Conductivity**
 
 An offline, interactive analytical chemistry demonstration developed for a first-year engineering PBL. Prepare a 40 mL beverage sample, observe simulated responses, and record measurements to construct optical and electrical calibration curves point by point.
@@ -29,5 +35,5 @@ The simulator interpolates the six recorded 40 mL calibration standards for Gato
 
 ## Attribution and publication
 
-Academic team project; reference measurements were collected by the SPECTRAION team. Product names identify the experimental sample only and do not imply affiliation or endorsement. Confirm team permission before public redistribution. Student identifiers, institutional templates and the poster are deliberately excluded from this package. No open-source license has been selected.
+The laboratory experiment was a collaborative academic PBL; the website was an optional independent extension developed by Ashwin Vibhuti, the sole student software developer, with AI-assisted tools. Reference measurements were collected by the SPECTRAION team. The maintainer reports that the team has consented to portfolio sharing. Product names identify the experimental sample only and do not imply affiliation or endorsement; third-party rights remain applicable. Student identifiers, institutional templates and the poster are deliberately excluded from this package. No open-source license has been selected.
 #
